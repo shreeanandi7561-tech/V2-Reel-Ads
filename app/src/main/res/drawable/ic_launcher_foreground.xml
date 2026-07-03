@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Golden Coin Circle -->
+    <path
+        android:pathData="M 54,24 A 30,30 0 1,1 53.99,24 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#FFC107">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="24"
+                android:startY="24"
+                android:endX="84"
+                android:endY="84"
+                android:type="linear">
+                <item android:color="#FFE082" android:offset="0.0" />
+                <item android:color="#FFB300" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Inner Coin Rim -->
+    <path
+        android:pathData="M 54,30 A 24,24 0 1,1 53.99,30 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFA000"
+        android:fillColor="#00000000" />
+
+    <!-- Center Star Cutout -->
+    <path
+        android:pathData="M 54,38 L 58.5,48 L 69,48.5 L 60.5,55.5 L 64,66 L 54,60 L 44,66 L 47.5,55.5 L 39,48.5 L 49.5,48 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="39"
+                android:startY="38"
+                android:endX="69"
+                android:endY="66"
+                android:type="linear">
+                <item android:color="#FFF9C4" android:offset="0.0" />
+                <item android:color="#FFD54F" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+</vector>
